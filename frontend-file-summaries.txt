@@ -1,0 +1,13 @@
+{
+  "frontend/src/index.css": "Global styles with saffron-gold-ivory OKLCH color palette, Playfair Display serif + Inter sans-serif fonts, mandala-inspired decorative utilities, hero overlay, gold gradient, and card glow effects for the VastuCheck Pro theme.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with Playfair Display/Inter font families, saffron-gold color tokens, custom border radii, card/glow box shadows, and fade-in/scale-in/spin-slow animations.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for evaluateVastu mutation (stores result in query cache), submitLead mutation, hasLead query, and getVastuResult cache accessor.",
+  "frontend/src/App.tsx": "TanStack Router setup with root layout route (wraps Layout), and child routes for / (LandingPage), /vastu-form (VastuFormPage), and /result (ResultPage).",
+  "frontend/src/components/Layout.tsx": "Full-page layout wrapper with sticky header (logo + nav + CTA), page content outlet, and footer with attribution, copyright, and caffeine.ai link.",
+  "frontend/src/pages/LandingPage.tsx": "Landing page with hero section (background image, headline, CTA), benefits grid, property type cards, how-it-works steps, and a final CTA button.",
+  "frontend/src/pages/VastuFormPage.tsx": "Vastu input form with property type/plot shape dropdowns plus 9 Vastu parameter selects (directions), progress bar, validation, and submit that calls evaluateVastu and navigates to /result.",
+  "frontend/src/pages/ResultPage.tsx": "Results page displaying Vastu score card, detailed field breakdown, priority corrections list, general tips, and the lead capture form below.",
+  "frontend/src/components/VastuScoreDisplay.tsx": "Circular SVG gauge showing the numeric Vastu score out of 100 with color-coded status badge and interpretation text based on score tier.",
+  "frontend/src/components/FieldBreakdown.tsx": "Per-field evaluation cards with ideal/neutral/negative badges, points display, expandable correction tips, and a summary row showing counts per evaluation type.",
+  "frontend/src/components/LeadCaptureForm.tsx": "Lead capture form with name/phone/email fields, validation, backend submitLead integration, success state, and duplicate-lead error handling."
+}

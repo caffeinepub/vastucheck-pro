@@ -1,0 +1,141 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "VastuCheck Pro — Vastu Compliance Checker Web App Frontend",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create landing page with hero section, headline, benefits subtext, and CTA button",
+      "acceptanceCriteria": [
+        "Hero section is visible on the landing page with the exact headline text.",
+        "Subtext paragraph describes key benefits for property buyers and investors.",
+        "CTA button is prominently styled and navigates to the Vastu input form.",
+        "Page is fully responsive on mobile, tablet, and desktop."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/LandingPage.tsx",
+          "operation": "create",
+          "description": "Create landing page component with hero section featuring the headline 'Check Your Property's Vastu in 60 Seconds', explanatory subtext about benefits for property buyers/investors/builders, and a CTA button labeled 'Start Vastu Analysis' that navigates to /vastu-form. Use the generated hero background image from frontend/public/assets/generated/hero-bg.dim_1440x700.png as the hero section background. Ensure the page is fully responsive."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add React Router setup with route for / pointing to LandingPage component, /vastu-form pointing to VastuFormPage, and /result pointing to ResultPage. Include a layout wrapper with navigation/header that displays the app logo from frontend/public/assets/generated/vastucheck-logo.dim_256x256.png."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Build multi-field Vastu Input Form with nine dropdown fields and submit button",
+      "acceptanceCriteria": [
+        "All nine fields are present with the specified options.",
+        "All fields are required; form cannot be submitted unless all fields are filled.",
+        "Submit button triggers score calculation and navigates to the result view.",
+        "Form is responsive and accessible."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/VastuFormPage.tsx",
+          "operation": "create",
+          "description": "Create Vastu Input Form page with nine required dropdown fields: Property Type (Residential/Commercial), Plot Shape (Square/Rectangular/Irregular), Main Entrance Direction (North/East/South/West), Kitchen Direction (North/East/South/West), Master Bedroom Direction (North/East/South/West), Bathroom Direction (North/East/South/West), Pooja Room Direction (North/East/South/West), North-East Corner Status (Open/Blocked/Toilet/Storage), and Plot Slope Direction (North/East/South/West). Include form validation to ensure all fields are filled before submission. Add a submit button labeled 'Check Vastu Score' that calls the backend evaluateVastu function and navigates to /result with the evaluation result. Use shadcn/ui form components for consistent styling."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create Result Page displaying Vastu score, status badge, per-field breakdown, and improvement suggestions",
+      "acceptanceCriteria": [
+        "Total score is displayed visually with the numeric value.",
+        "Status badge uses color coding matching severity level.",
+        "Each of the nine form fields is listed with its individual evaluation status.",
+        "Fields rated negative or neutral display a specific correction tip or improvement suggestion.",
+        "Page is responsive and accessible."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ResultPage.tsx",
+          "operation": "create",
+          "description": "Create Result Page component that displays the total Vastu Score prominently (as a large numeric display or circular gauge), a status badge with color coding (green for Excellent Vastu 80-100, yellow/orange for Good with Minor Corrections 60-79 or Needs Improvement 40-59, red for Major Vastu Issues below 40), and a per-field breakdown showing each of the nine fields with their evaluation status (ideal/neutral/negative). For fields rated neutral or negative, display specific correction tips and improvement suggestions. Include the LeadCaptureForm component below the results. Ensure the page is responsive and accessible."
+        },
+        {
+          "path": "frontend/src/components/VastuScoreDisplay.tsx",
+          "operation": "create",
+          "description": "Create a reusable component to display the Vastu score visually as a circular gauge or prominent score card with the numeric value out of 100. Use color coding to match the status badge severity level."
+        },
+        {
+          "path": "frontend/src/components/FieldBreakdown.tsx",
+          "operation": "create",
+          "description": "Create a component to display per-field evaluation results in a card-based layout. Show field name, user-selected value, evaluation status (ideal/neutral/negative with color-coded badges), and points awarded. For neutral or negative evaluations, display correction tips based on Vastu principles."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Add Lead Capture section with form for name, phone, email; persist leads in backend",
+      "acceptanceCriteria": [
+        "Lead capture section is visible below the result display.",
+        "Form collects name, phone number, and email address.",
+        "Submitted lead data is persisted in the backend canister.",
+        "A success confirmation message is shown after submission.",
+        "Form validates required fields before submission."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/LeadCaptureForm.tsx",
+          "operation": "create",
+          "description": "Create a Lead Capture form component with the heading 'Want a Professional Vastu & Investment Review?' containing three required fields: name (text input), phone number (tel input), and email address (email input). Include a submit button that calls the backend submitLead function. Validate all fields are filled before submission. Display a success confirmation message after successful submission. Use shadcn/ui form components for consistent styling."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Apply cohesive visual theme with saffron-gold-ivory palette, elegant typography, and mandala-inspired motifs",
+      "acceptanceCriteria": [
+        "Saffron/gold/ivory color palette is applied consistently across all pages.",
+        "Typography uses elegant headings and readable body fonts.",
+        "Decorative motifs are present but subtle, not distracting.",
+        "All pages share the same visual theme and spacing system.",
+        "Application is fully responsive across mobile, tablet, and desktop."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme with custom color palette: saffron (#FF9933), gold (#FFD700), ivory (#FFFFF0), deep cream (#FFF8DC), and appropriate semantic colors for success/warning/error states. Add custom font families: elegant serif/semi-serif for headings (e.g., Playfair Display, Crimson Text) and clean sans-serif for body text (e.g., Inter, Open Sans). Configure consistent spacing scale."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Import custom Google Fonts for the typography system. Apply base typography styles using the custom font families. Add utility classes for mandala-inspired decorative background patterns (subtle geometric motifs). Define consistent card shadow styles and spacing system. Apply warm saffron-gold-ivory color palette as CSS custom properties for easy reuse. Ensure all global styles support the cohesive visual theme."
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "create",
+          "description": "Create a Layout wrapper component that includes a header/navbar displaying the app logo from frontend/public/assets/generated/vastucheck-logo.dim_256x256.png and optional navigation links. Apply the saffron-gold-ivory color theme and consistent spacing. Wrap page content with subtle mandala-inspired background motifs. Ensure the layout is responsive across all viewport sizes."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Integrate generated hero background image and app logo as static assets",
+      "acceptanceCriteria": [
+        "Hero section uses the generated background image.",
+        "App logo is displayed in the navbar/header.",
+        "Images are served as static assets from frontend/public/assets/generated."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/LandingPage.tsx",
+          "operation": "modify",
+          "description": "Wire the generated hero background image frontend/public/assets/generated/hero-bg.dim_1440x700.png into the hero section as a background image using Tailwind CSS or inline styles. Ensure proper responsive behavior and image optimization."
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "modify",
+          "description": "Wire the generated app logo frontend/public/assets/generated/vastucheck-logo.dim_256x256.png into the header/navbar. Display the logo with appropriate sizing and positioning for mobile and desktop views."
+        }
+      ]
+    }
+  ]
+}

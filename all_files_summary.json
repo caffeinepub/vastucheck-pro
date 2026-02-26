@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Motoko actor that defines Vastu evaluation logic, scoring each of 9 room/direction fields as Ideal/Neutral/Negative with point values, aggregates a total score and status, and stores lead contact info in a map.",
+  "feature_evidence.json": "Feature evidence report mapping implemented features (landing page, Vastu input form, result page, lead capture) to their source files, components, and test IDs with confidence levels.",
+  "frontend-file-summaries.txt": "JSON document containing one-line summaries of each frontend source file, serving as a quick reference for the purpose and contents of every frontend module.",
+  "frontend/index.css": "Base Tailwind CSS entry file defining OKLCH CSS custom properties for light and dark color themes used throughout the app.",
+  "frontend/index.html": "Minimal HTML shell for the React SPA, mounting the app into a root div and loading the main TypeScript entry point.",
+  "frontend/src/App.tsx": "Sets up TanStack Router with a root layout route wrapping Layout, and child routes for the landing page (/), Vastu form (/vastu-form), and results (/result).",
+  "frontend/src/components/FieldBreakdown.tsx": "Renders per-field Vastu evaluation cards with Ideal/Neutral/Negative badges, point values, expandable correction tips keyed by field and direction value, and a summary count row.",
+  "frontend/src/components/Layout.tsx": "Full-page layout component providing a sticky header with logo, navigation links, and a CTA button, plus a footer with branding and attribution.",
+  "frontend/src/components/LeadCaptureForm.tsx": "A React form component that collects user name, phone, and email to submit a lead via the `useSubmitLead` mutation, showing a success confirmation card if already submitted or if a lead already exists.",
+  "frontend/src/components/VastuScoreDisplay.tsx": "A display component that renders a circular SVG gauge and status badge for a Vastu score (0–100), with color-coded styling based on four status tiers (Excellent, Good, Needs Improvement, Major Issues).",
+  "frontend/src/hooks/useActor.ts": "A custom hook that creates and caches an ICP actor (authenticated or anonymous) using React Query, and invalidates dependent queries whenever the actor changes due to identity updates.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides an `InternetIdentityProvider` context and `useInternetIdentity` hook for managing ICP Internet Identity authentication, including login, logout, and persisted identity state via `AuthClient`.",
+  "frontend/src/hooks/useQueries.ts": "Defines React Query hooks for the app's backend interactions: evaluating Vastu input, submitting a lead, checking if a lead exists, and retrieving a cached Vastu evaluation result.",
+  "frontend/src/index.css": "Global stylesheet that imports Google Fonts, configures Tailwind CSS with a saffron-gold-ivory OKLCH design token palette for both light and dark modes, and defines custom utility classes for gradients, mandala backgrounds, and animations.",
+  "frontend/src/main.tsx": "Application entry point that mounts the React app wrapped with `QueryClientProvider` and `InternetIdentityProvider` into the DOM root.",
+  "frontend/src/pages/LandingPage.tsx": "The marketing landing page featuring a hero section with a call-to-action to start a Vastu analysis, along with benefit cards, stats, and property type highlights.",
+  "frontend/src/pages/ResultPage.tsx": "Displays the Vastu evaluation results page, showing the total score, status, per-field breakdown, key recommendations for negative fields, and a lead capture form, redirecting to the form page if no result data is found.",
+  "frontend/src/pages/VastuFormPage.tsx": "Renders the multi-field Vastu input form with dropdowns for property type, plot shape, and nine directional fields, validates inputs, submits to the evaluation API, and navigates to the results page on success.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration defining custom fonts (Playfair Display, Inter), OKLCH-based design tokens for colors, extended border radii, box shadows, and animation keyframes, with plugins for typography, container queries, and animate.",
+  "project_state.json": "Project state manifest describing VastuCheck Pro's features, architecture, scoring logic, known issues, and image requirements, used to track implementation progress across versions."
+}

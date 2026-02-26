@@ -1,0 +1,208 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-25T17:18:18.378Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 7,
+    "implemented": 6,
+    "items": [
+      {
+        "id": "REQ-1",
+        "summary": "Create a landing page with a clean hero section featuring the headline 'Check Your Property's Vastu in 60 Seconds', explanatory subtext about benefits (accuracy, speed, guidance for buyers/investors/builders), and a prominent CTA button labeled 'Start Vastu Analysis' that navigates to the input form.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/LandingPage.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/LandingPage.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-2",
+        "summary": "Build a multi-field Vastu Input Form with the following fields: Property Type (dropdown: Residential / Commercial), Plot Shape (dropdown: Square / Rectangular / Irregular), Main Entrance Direction (dropdown: North / East / South / West), Kitchen Direction (dropdown: North / East / South / West), Master Bedroom Direction (dropdown: North / East / South / West), Bathroom Direction (dropdown: North / East / South / West), Pooja Room Direction (dropdown: North / East / South / West), North-East Corner Status (dropdown: Open / Blocked / Toilet / Storage), and Plot Slope Direction (dropdown: North / East / South / West). Include a submit button labeled 'Check Vastu Score'.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/VastuFormPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/VastuFormPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-3",
+        "summary": "Implement a Vastu scoring algorithm in the backend that accepts all nine form inputs and returns a numeric score out of 100. The algorithm must: assign +10 for ideal Vastu placements, +5 for neutral placements, and -10 for negative placements for each input field, based on classical Vastu Shastra rules (e.g., North or East entrance = ideal; South = negative; Kitchen in South-East = ideal; Pooja Room in North-East = ideal; North-East corner Open = ideal, Toilet = negative). Cap the final score between 0 and 100. Also return a status label: 'Excellent Vastu' (80–100), 'Good with Minor Corrections' (60–79), 'Needs Improvement' (40–59), 'Major Vastu Issues' (below 40). Return per-field evaluation results (ideal/neutral/negative) alongside the total score.",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-4",
+        "summary": "Create a Result Page that displays: the total Vastu Score prominently (e.g., as a circular gauge or score card), the status badge with appropriate color coding (green for Excellent, yellow/orange for Good/Needs Improvement, red for Major Issues), a per-field breakdown highlighting problematic areas, detailed improvement suggestions and correction tips for each field rated neutral or negative.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/ResultPage.tsx",
+          "frontend/src/components/VastuScoreDisplay.tsx",
+          "frontend/src/components/FieldBreakdown.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/ResultPage.tsx",
+          "frontend/src/components/VastuScoreDisplay.tsx",
+          "frontend/src/components/FieldBreakdown.tsx"
+        ]
+      },
+      {
+        "id": "REQ-5",
+        "summary": "Add a Lead Capture section below the results area with the heading 'Want a Professional Vastu & Investment Review?' and a simple form asking for the user's name, phone number, and email address, with a submit button. Store submitted leads in the backend.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/LeadCaptureForm.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/LeadCaptureForm.tsx"
+        ]
+      },
+      {
+        "id": "REQ-6",
+        "summary": "Apply a cohesive visual theme across the entire application: use a warm saffron-and-gold color palette with deep cream/ivory backgrounds, evocative of traditional Indian architecture and spirituality. Use elegant serif or semi-serif typography for headings and clean sans-serif for body text. Include subtle geometric mandala-inspired decorative motifs in section backgrounds. Ensure consistent spacing, card-based layouts, and smooth page transitions throughout.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/tailwind.config.js",
+          "frontend/src/index.css",
+          "frontend/src/components/Layout.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/tailwind.config.js",
+          "frontend/src/index.css",
+          "frontend/src/components/Layout.tsx"
+        ]
+      },
+      {
+        "id": "REQ-7",
+        "summary": "Generate and use a hero background image and an app logo image as static assets served from frontend/public/assets/generated.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/LandingPage.tsx",
+          "frontend/src/components/Layout.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/LandingPage.tsx",
+          "frontend/src/components/Layout.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "backend/main.mo",
+    "build-request.json",
+    "build-template/Dockerfile",
+    "build-template/LICENSE",
+    "build-template/README.md",
+    "build-template/deploy.sh",
+    "build-template/icp.yaml",
+    "build-template/package.json",
+    "build-template/pnpm-lock.yaml",
+    "build-template/pnpm-workspace.yaml",
+    "build-template/scripts/prune-unused-images.js",
+    "build-template/scripts/resize-images.js",
+    "build-template/src/backend/canister.yaml",
+    "build-template/src/backend/system-idl/aaaaa-aa.did",
+    "build-template/src/frontend/canister.yaml",
+    "build-template/src/frontend/components.json",
+    "build-template/src/frontend/env.json",
+    "build-template/src/frontend/eslint-rules/no-bigint-in-query-keys.js",
+    "build-template/src/frontend/eslint-rules/require-internet-identity-provider.js",
+    "build-template/src/frontend/eslint.config.js",
+    "build-template/src/frontend/package.json",
+    "build-template/src/frontend/postcss.config.js",
+    "build-template/src/frontend/src/components/ui/accordion.tsx",
+    "build-template/src/frontend/src/components/ui/alert-dialog.tsx",
+    "build-template/src/frontend/src/components/ui/alert.tsx",
+    "build-template/src/frontend/src/components/ui/aspect-ratio.tsx",
+    "build-template/src/frontend/src/components/ui/avatar.tsx",
+    "build-template/src/frontend/src/components/ui/badge.tsx",
+    "build-template/src/frontend/src/components/ui/breadcrumb.tsx",
+    "build-template/src/frontend/src/components/ui/button.tsx",
+    "build-template/src/frontend/src/components/ui/calendar.tsx",
+    "build-template/src/frontend/src/components/ui/card.tsx",
+    "build-template/src/frontend/src/components/ui/carousel.tsx",
+    "build-template/src/frontend/src/components/ui/chart.tsx",
+    "build-template/src/frontend/src/components/ui/checkbox.tsx",
+    "build-template/src/frontend/src/components/ui/collapsible.tsx",
+    "build-template/src/frontend/src/components/ui/command.tsx",
+    "build-template/src/frontend/src/components/ui/context-menu.tsx",
+    "build-template/src/frontend/src/components/ui/dialog.tsx",
+    "build-template/src/frontend/src/components/ui/drawer.tsx",
+    "build-template/src/frontend/src/components/ui/dropdown-menu.tsx",
+    "build-template/src/frontend/src/components/ui/form.tsx",
+    "build-template/src/frontend/src/components/ui/hover-card.tsx",
+    "build-template/src/frontend/src/components/ui/input-otp.tsx",
+    "build-template/src/frontend/src/components/ui/input.tsx",
+    "build-template/src/frontend/src/components/ui/label.tsx",
+    "build-template/src/frontend/src/components/ui/menubar.tsx",
+    "build-template/src/frontend/src/components/ui/navigation-menu.tsx",
+    "build-template/src/frontend/src/components/ui/pagination.tsx",
+    "build-template/src/frontend/src/components/ui/popover.tsx",
+    "build-template/src/frontend/src/components/ui/progress.tsx",
+    "build-template/src/frontend/src/components/ui/radio-group.tsx",
+    "build-template/src/frontend/src/components/ui/resizable.tsx",
+    "build-template/src/frontend/src/components/ui/scroll-area.tsx",
+    "build-template/src/frontend/src/components/ui/select.tsx",
+    "build-template/src/frontend/src/components/ui/separator.tsx",
+    "build-template/src/frontend/src/components/ui/sheet.tsx",
+    "build-template/src/frontend/src/components/ui/sidebar.tsx",
+    "build-template/src/frontend/src/components/ui/skeleton.tsx",
+    "build-template/src/frontend/src/components/ui/slider.tsx",
+    "build-template/src/frontend/src/components/ui/sonner.tsx",
+    "build-template/src/frontend/src/components/ui/switch.tsx",
+    "build-template/src/frontend/src/components/ui/table.tsx",
+    "build-template/src/frontend/src/components/ui/tabs.tsx",
+    "build-template/src/frontend/src/components/ui/textarea.tsx",
+    "build-template/src/frontend/src/components/ui/toggle-group.tsx",
+    "build-template/src/frontend/src/components/ui/toggle.tsx",
+    "build-template/src/frontend/src/components/ui/tooltip.tsx",
+    "build-template/src/frontend/src/hooks/use-mobile.tsx",
+    "build-template/src/frontend/src/lib/utils.ts",
+    "build-template/src/frontend/tsconfig.json",
+    "build-template/src/frontend/vite.config.js",
+    "build-template/tsconfig.json",
+    "caffeine.lock.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/public/assets/generated/hero-bg.dim_1440x700.png",
+    "frontend/public/assets/generated/vastucheck-logo.dim_256x256.png",
+    "frontend/src/App.tsx",
+    "frontend/src/backend.d.ts",
+    "frontend/src/backend.ts",
+    "frontend/src/components/FieldBreakdown.tsx",
+    "frontend/src/components/Layout.tsx",
+    "frontend/src/components/LeadCaptureForm.tsx",
+    "frontend/src/components/VastuScoreDisplay.tsx",
+    "frontend/src/config.ts",
+    "frontend/src/declarations/backend.did.d.ts",
+    "frontend/src/declarations/backend.did.js",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/LandingPage.tsx",
+    "frontend/src/pages/ResultPage.tsx",
+    "frontend/src/pages/VastuFormPage.tsx",
+    "frontend/src/ui-summary.json",
+    "frontend/src/utils/StorageClient.ts",
+    "frontend/tailwind.config.js",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "kind": "build_request",
+  "title": "VastuCheck Pro — Vastu Compliance Checker Web App",
+  "projectName": "VastuCheck Pro",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a landing page with a clean hero section featuring the headline 'Check Your Property's Vastu in 60 Seconds', explanatory subtext about benefits (accuracy, speed, guidance for buyers/investors/builders), and a prominent CTA button labeled 'Start Vastu Analysis' that navigates to the input form.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Clean hero section",
+          "Headline: 'Check Your Property's Vastu in 60 Seconds'",
+          "CTA button: 'Start Vastu Analysis'"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section is visible on the landing page with the exact headline text.",
+        "Subtext paragraph describes key benefits for property buyers and investors.",
+        "CTA button is prominently styled and navigates to the Vastu input form.",
+        "Page is fully responsive on mobile, tablet, and desktop."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Build a multi-field Vastu Input Form with the following fields: Property Type (dropdown: Residential / Commercial), Plot Shape (dropdown: Square / Rectangular / Irregular), Main Entrance Direction (dropdown: North / East / South / West), Kitchen Direction (dropdown: North / East / South / West), Master Bedroom Direction (dropdown: North / East / South / West), Bathroom Direction (dropdown: North / East / South / West), Pooja Room Direction (dropdown: North / East / South / West), North-East Corner Status (dropdown: Open / Blocked / Toilet / Storage), and Plot Slope Direction (dropdown: North / East / South / West). Include a submit button labeled 'Check Vastu Score'.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Property Type (Dropdown: Residential / Commercial)",
+          "Plot Shape (Square / Rectangular / Irregular)",
+          "Main Entrance Direction (North / East / South / West)",
+          "North-East Corner Status (Open / Blocked / Toilet / Storage)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All nine fields are present with the specified options.",
+        "All fields are required; form cannot be submitted unless all fields are filled.",
+        "Submit button triggers score calculation and navigates to the result view.",
+        "Form is responsive and accessible."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Implement a Vastu scoring algorithm in the backend that accepts all nine form inputs and returns a numeric score out of 100. The algorithm must: assign +10 for ideal Vastu placements, +5 for neutral placements, and -10 for negative placements for each input field, based on classical Vastu Shastra rules (e.g., North or East entrance = ideal; South = negative; Kitchen in South-East = ideal; Pooja Room in North-East = ideal; North-East corner Open = ideal, Toilet = negative). Cap the final score between 0 and 100. Also return a status label: 'Excellent Vastu' (80–100), 'Good with Minor Corrections' (60–79), 'Needs Improvement' (40–59), 'Major Vastu Issues' (below 40). Return per-field evaluation results (ideal/neutral/negative) alongside the total score.",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Each ideal placement gives +10 points",
+          "Neutral gives +5",
+          "Negative gives -10",
+          "Total Vastu Score (Out of 100)",
+          "80-100 = Excellent Vastu",
+          "60-79 = Good with Minor Corrections",
+          "40-59 = Needs Improvement",
+          "Below 40 = Major Vastu Issues"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend exposes a query/update function accepting all nine input fields.",
+        "Score is correctly computed based on Vastu rules and capped at 0–100.",
+        "Correct status badge label is returned with the score.",
+        "Per-field evaluation (ideal/neutral/negative) is included in the response.",
+        "All nine fields contribute to the score calculation."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create a Result Page that displays: the total Vastu Score prominently (e.g., as a circular gauge or score card), the status badge with appropriate color coding (green for Excellent, yellow/orange for Good/Needs Improvement, red for Major Issues), a per-field breakdown highlighting problematic areas, detailed improvement suggestions and correction tips for each field rated neutral or negative.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Show detailed suggestions for improvement",
+          "Highlight problematic areas",
+          "Provide correction tips"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Total score is displayed visually with the numeric value.",
+        "Status badge uses color coding matching severity level.",
+        "Each of the nine form fields is listed with its individual evaluation status.",
+        "Fields rated negative or neutral display a specific correction tip or improvement suggestion.",
+        "Page is responsive and accessible."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add a Lead Capture section below the results area with the heading 'Want a Professional Vastu & Investment Review?' and a simple form asking for the user's name, phone number, and email address, with a submit button. Store submitted leads in the backend.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Want a Professional Vastu & Investment Review"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Lead capture section is visible below the result display.",
+        "Form collects name, phone number, and email address.",
+        "Submitted lead data is persisted in the backend canister.",
+        "A success confirmation message is shown after submission.",
+        "Form validates required fields before submission."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Apply a cohesive visual theme across the entire application: use a warm saffron-and-gold color palette with deep cream/ivory backgrounds, evocative of traditional Indian architecture and spirituality. Use elegant serif or semi-serif typography for headings and clean sans-serif for body text. Include subtle geometric mandala-inspired decorative motifs in section backgrounds. Ensure consistent spacing, card-based layouts, and smooth page transitions throughout.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "modern, responsive web application",
+          "Target Audience: Indian real estate buyers, investors, and builders"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Saffron/gold/ivory color palette is applied consistently across all pages.",
+        "Typography uses elegant headings and readable body fonts.",
+        "Decorative motifs are present but subtle, not distracting.",
+        "All pages share the same visual theme and spacing system.",
+        "Application is fully responsive across mobile, tablet, and desktop."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Generate and use a hero background image and an app logo image as static assets served from frontend/public/assets/generated.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Clean hero section"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section uses the generated background image.",
+        "App logo is displayed in the navbar/header.",
+        "Images are served as static assets from frontend/public/assets/generated."
+      ]
+    }
+  ],
+  "constraints": [
+    "All Vastu scoring logic must reside in the single Motoko backend actor.",
+    "Do not use any external APIs, databases, or third-party authentication services.",
+    "All user-facing text must be in English.",
+    "Immutable frontend paths (hooks, ui components, main.tsx) must not be modified."
+  ],
+  "nonGoals": [
+    "No real-time consultation or chat features.",
+    "No user authentication or login system.",
+    "No payment processing or subscription functionality.",
+    "No multi-language support.",
+    "No map or geolocation features.",
+    "No email or SMS notification delivery."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Wide hero background with an aerial view of an elegant Indian residential villa courtyard with geometric symmetry, warm golden hour light, soft saffron and ivory tones, architectural photography style (hero-bg.dim_1440x700.png)",
+      "Square app logo featuring a stylized compass rose inside a mandala-inspired circular border, saffron and gold on ivory background, flat vector style (vastucheck-logo.dim_256x256.png)"
+    ],
+    "edits": []
+  }
+}

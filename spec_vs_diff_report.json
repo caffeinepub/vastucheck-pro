@@ -1,0 +1,75 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-25T17:18:18.375Z",
+  "summary": "The diff implements most of the requested requirements, but there are notable deviations in REQ-2 and REQ-3 where the specified form fields and backend inputs differ from what was requested. The backend uses different field names (livingRoom, balcony, staircase, openArea) instead of the specified ones (Bathroom Direction, North-East Corner Status as Open/Blocked/Toilet/Storage, Plot Slope Direction). REQ-7 image assets are referenced but no actual generated image files are present in the diff.",
+  "missing_requirements": [
+    {
+      "id": "REQ-2",
+      "requirement": "Form fields must include: Bathroom Direction, North-East Corner Status with options Open/Blocked/Toilet/Storage, and Plot Slope Direction (North/East/South/West). Submit button labeled 'Check Vastu Score'.",
+      "reason": "The form in VastuFormPage.tsx uses different fields: 'livingRoom', 'balcony', 'staircase', and 'openArea' instead of the specified Bathroom Direction, North-East Corner Status (Open/Blocked/Toilet/Storage), and Plot Slope Direction. The North-East Corner Status options should be Open/Blocked/Toilet/Storage, not cardinal directions.",
+      "evidence": [
+        "frontend/src/pages/VastuFormPage.tsx"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "requirement": "Backend must accept the nine specified inputs including North-East Corner Status (Open/Blocked/Toilet/Storage) and Plot Slope Direction, with scoring rules: North-East corner Open = ideal, Toilet = negative.",
+      "reason": "The backend VastuInput type uses fields mainEntrance, kitchen, masterBedroom, livingRoom, poojaRoom, toilet, balcony, staircase, openArea which do not match the spec's required fields. The North-East Corner Status with Open/Blocked/Toilet/Storage options is not present as specified.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "requirement": "Hero background image (hero-bg.dim_1440x700.png) and app logo (vastucheck-logo.dim_256x256.png) must be present as static assets in frontend/public/assets/generated.",
+      "reason": "The diff shows no added image files in frontend/public/assets/generated. The images are referenced in code but the actual image files are not listed as added files in the diff.",
+      "evidence": [
+        "frontend/src/pages/LandingPage.tsx",
+        "frontend/src/components/Layout.tsx"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "The form includes Living Room Direction, Balcony Direction, and Staircase Direction fields which were not requested.",
+      "reason": "REQ-2 specifies exactly nine fields: Property Type, Plot Shape, Main Entrance Direction, Kitchen Direction, Master Bedroom Direction, Bathroom Direction, Pooja Room Direction, North-East Corner Status, and Plot Slope Direction. The implementation replaces some of these with Living Room, Balcony, and Staircase fields.",
+      "evidence": [
+        "frontend/src/pages/VastuFormPage.tsx",
+        "backend/main.mo"
+      ]
+    },
+    {
+      "description": "Backend uses Principal-keyed lead storage with a hasLead() function checking per-principal lead existence for deduplication.",
+      "reason": "The spec only requires storing submitted leads in the backend canister. Using Principal-based deduplication and a hasLead() query is an additional feature not requested. The spec also states no user authentication, yet lead storage is keyed by Principal.",
+      "evidence": [
+        "backend/main.mo",
+        "frontend/src/hooks/useQueries.ts",
+        "frontend/src/components/LeadCaptureForm.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.78,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/FieldBreakdown.tsx",
+    "frontend/src/components/Layout.tsx",
+    "frontend/src/components/LeadCaptureForm.tsx",
+    "frontend/src/components/VastuScoreDisplay.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/LandingPage.tsx",
+    "frontend/src/pages/ResultPage.tsx",
+    "frontend/src/pages/VastuFormPage.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

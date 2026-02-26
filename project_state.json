@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "VastuCheck Pro — a modern, responsive web application that helps Indian real estate buyers, investors, and builders check the Vastu compliance of residential or commercial properties. Features include a landing page with CTA, a detailed Vastu input form, a scoring algorithm, a results page with improvement suggestions, and a lead capture section.",
+  "architectural_notes": [
+    "Web app targets Indian real estate audience; UI should reflect trust and professionalism",
+    "Scoring logic: +10 ideal placement, +5 neutral, -10 negative; max score 100 with 4 status tiers"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Wide hero background with an aerial view of an elegant Indian residential villa courtyard with geometric symmetry, warm golden hour light, soft saffron and ivory tones, architectural photography style (hero-bg.dim_1440x700.png)\n- Square app logo featuring a stylized compass rose inside a mandala-inspired circular border, saffron and gold on ivory background, flat vector style (vastucheck-logo.dim_256x256.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-landing-page-with-a-clean-hero-section-featuring-the-headline-check-your-property-s-vastu-in-60-seconds-explanatory-subtext-about-benefits-accuracy-speed-guidance-for-buyers-investors-builders-and-a-prominent-cta-button-labeled-start-vastu-analysis-that-navigates-to-the-input-form",
+      "title": "Create a landing page with a clean hero section featuring the headline 'Check Your Property's Vastu in 60 Seconds', explanatory subtext about benefits (accuracy, speed, guidance for buyers/investors/builders), and a prominent CTA button labeled 'Start Vastu Analysis' that navigates to the input form.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-multi-field-vastu-input-form-with-the-following-fields-property-type-dropdown-residential-commercial-plot-shape-dropdown-square-rectangular-irregular-main-entrance-direction-dropdown-north-east-south-west-kitchen-direction-dropdown-north-east-south-west-master-bedroom-direction-dropdown-north-east-south-west-bathroom-direction-dropdown-north-east-south-west-pooja-room-direction-dropdown-north-east-south-west-north-east-corner-status-dropdown-open-blocked-toilet-storage-and-plot-slope-direction-dropdown-north-east-south-west-include-a-submit-button-labeled-check-vastu-score",
+      "title": "Build a multi-field Vastu Input Form with the following fields: Property Type (dropdown: Residential / Commercial), Plot Shape (dropdown: Square / Rectangular / Irregular), Main Entrance Direction (dropdown: North / East / South / West), Kitchen Direction (dropdown: North / East / South / West), Master Bedroom Direction (dropdown: North / East / South / West), Bathroom Direction (dropdown: North / East / South / West), Pooja Room Direction (dropdown: North / East / South / West), North-East Corner Status (dropdown: Open / Blocked / Toilet / Storage), and Plot Slope Direction (dropdown: North / East / South / West). Include a submit button labeled 'Check Vastu Score'.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-result-page-that-displays-the-total-vastu-score-prominently-e-g-as-a-circular-gauge-or-score-card-the-status-badge-with-appropriate-color-coding-green-for-excellent-yellow-orange-for-good-needs-improvement-red-for-major-issues-a-per-field-breakdown-highlighting-problematic-areas-detailed-improvement-suggestions-and-correction-tips-for-each-field-rated-neutral-or-negative",
+      "title": "Create a Result Page that displays: the total Vastu Score prominently (e.g., as a circular gauge or score card), the status badge with appropriate color coding (green for Excellent, yellow/orange for Good/Needs Improvement, red for Major Issues), a per-field breakdown highlighting problematic areas, detailed improvement suggestions and correction tips for each field rated neutral or negative.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-lead-capture-section-below-the-results-area-with-the-heading-want-a-professional-vastu-investment-review-and-a-simple-form-asking-for-the-user-s-name-phone-number-and-email-address-with-a-submit-button-store-submitted-leads-in-the-backend",
+      "title": "Add a Lead Capture section below the results area with the heading 'Want a Professional Vastu & Investment Review?' and a simple form asking for the user's name, phone number, and email address, with a submit button. Store submitted leads in the backend.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-visual-theme-across-the-entire-application-use-a-warm-saffron-and-gold-color-palette-with-deep-cream-ivory-backgrounds-evocative-of-traditional-indian-architecture-and-spirituality-use-elegant-serif-or-semi-serif-typography-for-headings-and-clean-sans-serif-for-body-text-include-subtle-geometric-mandala-inspired-decorative-motifs-in-section-backgrounds-ensure-consistent-spacing-card-based-layouts-and-smooth-page-transitions-throughout",
+      "title": "Apply a cohesive visual theme across the entire application: use a warm saffron-and-gold color palette with deep cream/ivory backgrounds, evocative of traditional Indian architecture and spirituality. Use elegant serif or semi-serif typography for headings and clean sans-serif for body text. Include subtle geometric mandala-inspired decorative motifs in section backgrounds. Ensure consistent spacing, card-based layouts, and smooth page transitions throughout.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-and-use-a-hero-background-image-and-an-app-logo-image-as-static-assets-served-from-frontend-public-assets-generated",
+      "title": "Generate and use a hero background image and an app logo image as static assets served from frontend/public/assets/generated.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Landing page with hero section, headline, subtext, and CTA button",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Vastu input form with property type, plot shape, directions, NE corner status, and slope",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Vastu scoring algorithm: +10 ideal, +5 neutral, -10 negative; score out of 100 with status badge",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Result page with detailed improvement suggestions, problem highlights, and correction tips",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Lead capture section below results: 'Want a Professional Vastu & Investment Review'",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Implement a Vastu scoring algorithm in the backend that accepts all nine form inputs and returns a numeric score out of 100. The algorithm must: assign +10 for ideal Vastu placements, +5 for neutral placements, and -10 for negative placements for each input field, based on classical Vastu Shastra rules (e.g., North or East entrance = ideal; South = negative; Kitchen in South-East = ideal; Pooja Room in North-East = ideal; North-East corner Open = ideal, Toilet = negative). Cap the final score between 0 and 100. Also return a status label: 'Excellent Vastu' (80–100), 'Good with Minor Corrections' (60–79), 'Needs Improvement' (40–59), 'Major Vastu Issues' (below 40). Return per-field evaluation results (ideal/neutral/negative) alongside the total score.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "VastuCheck Pro",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

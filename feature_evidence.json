@@ -1,0 +1,119 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-landing-page-with-a-clean-hero-section-featuring-the-headline-check-your-property-s-vastu-in-60-seconds-explanatory-subtext-about-benefits-accuracy-speed-guidance-for-buyers-investors-builders-and-a-prominent-cta-button-labeled-start-vastu-analysis-that-navigates-to-the-input-form",
+      "featureTitle": "Create a landing page with a clean hero section featuring the headline 'Check Your Property's Vastu in 60 Seconds', explanatory subtext about benefits (accuracy, speed, guidance for buyers/investors/builders), and a prominent CTA button labeled 'Start Vastu Analysis' that navigates to the input form.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/LandingPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-a-multi-field-vastu-input-form-with-the-following-fields-property-type-dropdown-residential-commercial-plot-shape-dropdown-square-rectangular-irregular-main-entrance-direction-dropdown-north-east-south-west-kitchen-direction-dropdown-north-east-south-west-master-bedroom-direction-dropdown-north-east-south-west-bathroom-direction-dropdown-north-east-south-west-pooja-room-direction-dropdown-north-east-south-west-north-east-corner-status-dropdown-open-blocked-toilet-storage-and-plot-slope-direction-dropdown-north-east-south-west-include-a-submit-button-labeled-check-vastu-score",
+      "featureTitle": "Build a multi-field Vastu Input Form with the following fields: Property Type (dropdown: Residential / Commercial), Plot Shape (dropdown: Square / Rectangular / Irregular), Main Entrance Direction (dropdown: North / East / South / West), Kitchen Direction (dropdown: North / East / South / West), Master Bedroom Direction (dropdown: North / East / South / West), Bathroom Direction (dropdown: North / East / South / West), Pooja Room Direction (dropdown: North / East / South / West), North-East Corner Status (dropdown: Open / Blocked / Toilet / Storage), and Plot Slope Direction (dropdown: North / East / South / West). Include a submit button labeled 'Check Vastu Score'.",
+      "files": [
+        "frontend/src/pages/VastuFormPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-result-page-that-displays-the-total-vastu-score-prominently-e-g-as-a-circular-gauge-or-score-card-the-status-badge-with-appropriate-color-coding-green-for-excellent-yellow-orange-for-good-needs-improvement-red-for-major-issues-a-per-field-breakdown-highlighting-problematic-areas-detailed-improvement-suggestions-and-correction-tips-for-each-field-rated-neutral-or-negative",
+      "featureTitle": "Create a Result Page that displays: the total Vastu Score prominently (e.g., as a circular gauge or score card), the status badge with appropriate color coding (green for Excellent, yellow/orange for Good/Needs Improvement, red for Major Issues), a per-field breakdown highlighting problematic areas, detailed improvement suggestions and correction tips for each field rated neutral or negative.",
+      "files": [
+        "frontend/src/components/FieldBreakdown.tsx",
+        "frontend/src/components/VastuScoreDisplay.tsx",
+        "frontend/src/pages/ResultPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-lead-capture-section-below-the-results-area-with-the-heading-want-a-professional-vastu-investment-review-and-a-simple-form-asking-for-the-user-s-name-phone-number-and-email-address-with-a-submit-button-store-submitted-leads-in-the-backend",
+      "featureTitle": "Add a Lead Capture section below the results area with the heading 'Want a Professional Vastu & Investment Review?' and a simple form asking for the user's name, phone number, and email address, with a submit button. Store submitted leads in the backend.",
+      "files": [
+        "frontend/src/components/LeadCaptureForm.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-cohesive-visual-theme-across-the-entire-application-use-a-warm-saffron-and-gold-color-palette-with-deep-cream-ivory-backgrounds-evocative-of-traditional-indian-architecture-and-spirituality-use-elegant-serif-or-semi-serif-typography-for-headings-and-clean-sans-serif-for-body-text-include-subtle-geometric-mandala-inspired-decorative-motifs-in-section-backgrounds-ensure-consistent-spacing-card-based-layouts-and-smooth-page-transitions-throughout",
+      "featureTitle": "Apply a cohesive visual theme across the entire application: use a warm saffron-and-gold color palette with deep cream/ivory backgrounds, evocative of traditional Indian architecture and spirituality. Use elegant serif or semi-serif typography for headings and clean sans-serif for body text. Include subtle geometric mandala-inspired decorative motifs in section backgrounds. Ensure consistent spacing, card-based layouts, and smooth page transitions throughout.",
+      "files": [
+        "frontend/src/components/Layout.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-generate-and-use-a-hero-background-image-and-an-app-logo-image-as-static-assets-served-from-frontend-public-assets-generated",
+      "featureTitle": "Generate and use a hero background image and an app logo image as static assets served from frontend/public/assets/generated.",
+      "files": [
+        "frontend/src/components/Layout.tsx",
+        "frontend/src/pages/LandingPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
